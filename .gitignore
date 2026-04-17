@@ -13,7 +13,6 @@ checkpoints_halo*
 outputs*
 slurm-*
 *.pt
-*.png
 lightning_logs*
 datasets*
 notebooks*
