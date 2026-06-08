@@ -12,7 +12,6 @@ temp/
 checkpoints_halo*
 outputs*
 slurm-*
-*.pt
 lightning_logs*
 datasets*
 notebooks*
