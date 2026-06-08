@@ -1,0 +1,12 @@
+torch
+numpy
+scipy
+matplotlib
+tqdm
+ipython
+diffusers
+pytorch_lightning
+pytorch_optimizer
+rangerlite
+torchdiffeq
+omnilearned @ git+https://github.com/ViniciusMikuni/OmniLearned.git@922355db6269061af9e8a36a7c6a118e7c6609c4
